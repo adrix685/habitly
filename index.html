@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Habitly | Build Better Habits</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER / NAVIGATION
+    ========================== -->
+
+    <header class="header">
+
+        <div class="header-container">
+
+            <!-- Brand Logo -->
+            <a href="#" class="logo">
+                <span class="logo-icon">🌱</span>
+                <span>Habitly</span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="navigation" aria-label="Main navigation">
+                <span class="nav-item active">My Dashboard</span>
+            </nav>
+
+            <!-- Date -->
+            <div class="header-date">
+                <span>📅</span>
+                <span>Monday, 7 December</span>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main class="dashboard">
+
+        <!-- Welcome Section -->
+
+        <section class="welcome-section">
+
+            <div class="welcome-content">
+
+                <p class="welcome-label">YOUR PERSONAL HABIT TRACKER</p>
+
+                <h1>Good morning! 👋</h1>
+
+                <p class="welcome-description">
+                    Build consistency, one day at a time.
+                    Every small step brings you closer to your goals.
+                </p>
+
+            </div>
+
+            <div class="welcome-badge">
+                ✨ Stay Consistent
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SUMMARY STATISTICS
+        ========================== -->
+
+        <section class="stats-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Your Overview</h2>
+                    <p>Here's how you're doing today.</p>
+                </div>
+            </div>
+
+
+            <div class="stats-grid">
+
+                <!-- Stat Card 1 -->
+
+                <article class="stat-card stat-teal">
+
+                    <div class="stat-top">
+                        <span class="stat-icon">🎯</span>
+                        <span class="stat-label">DAILY PROGRESS</span>
+                    </div>
+
+                    <h3>3/5</h3>
+
+                    <p>Habits completed today</p>
+
+                    <div class="stat-progress">
+                        <div class="stat-progress-fill progress-60"></div>
+                    </div>
+
+                    <span class="stat-note">60% completed</span>
+
+                </article>
+
+
+                <!-- Stat Card 2 -->
+
+                <article class="stat-card stat-orange">
+
+                    <div class="stat-top">
+                        <span class="stat-icon">🔥</span>
+                        <span class="stat-label">BEST STREAK</span>
+                    </div>
+
+                    <h3>12 Days</h3>
+
+                    <p>Your longest habit streak</p>
+
+                    <span class="stat-note">Keep the momentum going!</span>
+
+                </article>
+
+
+                <!-- Stat Card 3 -->
+
+                <article class="stat-card stat-purple">
+
+                    <div class="stat-top">
+                        <span class="stat-icon">📈</span>
+                        <span class="stat-label">WEEKLY PROGRESS</span>
+                    </div>
+
+                    <h3>78%</h3>
+
+                    <p>Your weekly completion rate</p>
+
+                    <div class="stat-progress">
+                        <div class="stat-progress-fill progress-78"></div>
+                    </div>
+
+                    <span class="stat-note">Great work this week!</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             HABIT CARDS
+        ========================== -->
+
+        <section class="habits-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Your Daily Habits</h2>
+                    <p>Stay focused and keep building better routines.</p>
+                </div>
+
+                <span class="habit-count">5 HABITS</span>
+
+            </div>
+
+
+            <div class="habits-grid">
+
+                <!-- Habit 1 -->
+
+                <article class="habit-card">
+
+                    <div class="habit-card-top">
+
+                        <div class="habit-icon icon-blue">
+                            💧
+                        </div>
+
+                        <span class="streak-badge">🔥 7 days</span>
+
+                    </div>
+
+                    <h3>Drink Water</h3>
+
+                    <p class="habit-description">
+                        Stay hydrated and keep your body healthy.
+                    </p>
+
+                    <div class="habit-progress-info">
+                        <span>Daily progress</span>
+                        <span>80%</span>
+                    </div>
+
+                    <div class="habit-progress">
+                        <div class="habit-progress-fill progress-80"></div>
+                    </div>
+
+                    <button type="button" class="complete-btn">
+                        Complete <span>✓</span>
+                    </button>
+
+                </article>
+
+
+                <!-- Habit 2 -->
+
+                <article class="habit-card">
+
+                    <div class="habit-card-top">
+
+                        <div class="habit-icon icon-purple">
+                            📚
+                        </div>
+
+                        <span class="streak-badge">🔥 12 days</span>
+
+                    </div>
+
+                    <h3>Read Books</h3>
+
+                    <p class="habit-description">
+                        Spend some time learning something new.
+                    </p>
+
+                    <div class="habit-progress-info">
+                        <span>Daily progress</span>
+                        <span>60%</span>
+                    </div>
+
+                    <div class="habit-progress">
+                        <div class="habit-progress-fill progress-60"></div>
+                    </div>
+
+                    <button type="button" class="complete-btn">
+                        Complete <span>✓</span>
+                    </button>
+
+                </article>
+
+
+                <!-- Habit 3 -->
+
+                <article class="habit-card">
+
+                    <div class="habit-card-top">
+
+                        <div class="habit-icon icon-orange">
+                            🏃
+                        </div>
+
+                        <span class="streak-badge">🔥 5 days</span>
+
+                    </div>
+
+                    <h3>Exercise</h3>
+
+                    <p class="habit-description">
+                        Keep moving and improve your fitness.
+                    </p>
+
+                    <div class="habit-progress-info">
+                        <span>Daily progress</span>
+                        <span>40%</span>
+                    </div>
+
+                    <div class="habit-progress">
+                        <div class="habit-progress-fill progress-40"></div>
+                    </div>
+
+                    <button type="button" class="complete-btn">
+                        Complete <span>✓</span>
+                    </button>
+
+                </article>
+
+
+                <!-- Habit 4 -->
+
+                <article class="habit-card">
+
+                    <div class="habit-card-top">
+
+                        <div class="habit-icon icon-pink">
+                            🧘
+                        </div>
+
+                        <span class="streak-badge">🔥 9 days</span>
+
+                    </div>
+
+                    <h3>Meditation</h3>
+
+                    <p class="habit-description">
+                        Relax your mind and find inner balance.
+                    </p>
+
+                    <div class="habit-progress-info">
+                        <span>Daily progress</span>
+                        <span>100%</span>
+                    </div>
+
+                    <div class="habit-progress">
+                        <div class="habit-progress-fill progress-100"></div>
+                    </div>
+
+                    <button type="button" class="complete-btn">
+                        Complete <span>✓</span>
+                    </button>
+
+                </article>
+
+
+                <!-- Habit 5 -->
+
+                <article class="habit-card">
+
+                    <div class="habit-card-top">
+
+                        <div class="habit-icon icon-green">
+                            💻
+                        </div>
+
+                        <span class="streak-badge">🔥 15 days</span>
+
+                    </div>
+
+                    <h3>Coding Practice</h3>
+
+                    <p class="habit-description">
+                        Improve your programming skills every day.
+                    </p>
+
+                    <div class="habit-progress-info">
+                        <span>Daily progress</span>
+                        <span>70%</span>
+                    </div>
+
+                    <div class="habit-progress">
+                        <div class="habit-progress-fill progress-70"></div>
+                    </div>
+
+                    <button type="button" class="complete-btn">
+                        Complete <span>✓</span>
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <p>
+            Built with the CodGen Frontend Internship |
+            <a href="https://codgen.in" target="_blank" rel="noopener noreferrer">
+                codgen.in
+            </a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
